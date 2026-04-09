@@ -1,0 +1,3 @@
+TABLE: t_Provvigioni_Selezione
+--------------------------------------------------
+IdPraticaServizio | Type=4 | Size=4 | Required=Vero

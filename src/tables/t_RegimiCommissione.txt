@@ -1,0 +1,15 @@
+TABLE: t_RegimiCommissione
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+Codice | Type=10 | Size=255 | Required=Falso
+Descrizione | Type=10 | Size=255 | Required=Falso
+PercentualeVenditore | Type=7 | Size=8 | Required=Falso
+Manuale | Type=1 | Size=1 | Required=Falso
+Attivo | Type=1 | Size=1 | Required=Falso
+CreatedAt | Type=8 | Size=8 | Required=Falso
+CreatedFrom | Type=10 | Size=255 | Required=Falso
+ModifiedAt | Type=8 | Size=8 | Required=Falso
+ModifiedFrom | Type=10 | Size=255 | Required=Falso
+Deleted | Type=1 | Size=1 | Required=Falso
+DeletedAt | Type=8 | Size=8 | Required=Falso
+DeletedFrom | Type=10 | Size=255 | Required=Falso

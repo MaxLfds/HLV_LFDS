@@ -1,0 +1,5 @@
+TABLE: t_VersamentiDettaglioTemp
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+Utente | Type=10 | Size=255 | Required=Falso
+IdIncasso | Type=4 | Size=4 | Required=Falso

@@ -1,0 +1,10 @@
+TABLE: t_UiMessages
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+Area | Type=10 | Size=255 | Required=Falso
+Code | Type=10 | Size=255 | Required=Falso
+Title | Type=10 | Size=255 | Required=Falso
+Body | Type=12 | Size=0 | Required=Falso
+Icon | Type=10 | Size=255 | Required=Falso
+Buttons | Type=10 | Size=255 | Required=Falso
+IsActive | Type=1 | Size=1 | Required=Falso

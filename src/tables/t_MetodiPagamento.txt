@@ -1,0 +1,11 @@
+TABLE: t_MetodiPagamento
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+Descrizione | Type=10 | Size=255 | Required=Falso
+CreatedAt | Type=8 | Size=8 | Required=Falso
+CreatedFrom | Type=10 | Size=255 | Required=Falso
+ModifiedAt | Type=8 | Size=8 | Required=Falso
+ModifiedFrom | Type=10 | Size=255 | Required=Falso
+Deleted | Type=1 | Size=1 | Required=Falso
+DeletedAt | Type=8 | Size=8 | Required=Falso
+DeletedFrom | Type=10 | Size=255 | Required=Falso

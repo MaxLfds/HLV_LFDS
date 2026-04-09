@@ -1,0 +1,18 @@
+TABLE: t_Versamenti
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+DataVersamento | Type=8 | Size=8 | Required=Falso
+TotaleSelezionati | Type=5 | Size=8 | Required=Falso
+ImportoVersato | Type=5 | Size=8 | Required=Falso
+DifferenzaFondoCassa | Type=5 | Size=8 | Required=Falso
+FondoCassaProgressivo | Type=5 | Size=8 | Required=Falso
+Contabilizzato | Type=1 | Size=1 | Required=Falso
+NoteVersamento | Type=12 | Size=0 | Required=Falso
+ApertaDaUtente | Type=10 | Size=255 | Required=Falso
+CreatedAt | Type=8 | Size=8 | Required=Falso
+CreatedFrom | Type=10 | Size=255 | Required=Falso
+ModifiedAt | Type=8 | Size=8 | Required=Falso
+ModifiedFrom | Type=10 | Size=255 | Required=Falso
+Deleted | Type=1 | Size=1 | Required=Falso
+DeletedAt | Type=8 | Size=8 | Required=Falso
+DeletedFrom | Type=10 | Size=255 | Required=Falso

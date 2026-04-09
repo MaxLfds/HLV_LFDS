@@ -1,0 +1,5 @@
+TABLE: t_NavStack
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+Pos | Type=4 | Size=4 | Required=Falso
+FormName | Type=10 | Size=255 | Required=Falso

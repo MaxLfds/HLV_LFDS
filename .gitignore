@@ -1,0 +1,21 @@
+# Access runtime / lock files
+*.laccdb
+*.ldb
+
+# Temporary / backup files
+*.tmp
+*.bak
+*.old
+*.~accdb
+
+# Compiled / exported clutter
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional: ignore working db if non vuoi versionarla
+# database/working/*.accdb

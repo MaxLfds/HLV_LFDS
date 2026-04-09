@@ -1,0 +1,5 @@
+TABLE: t_Ricordami
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+NomeUtente | Type=10 | Size=255 | Required=Falso
+Password | Type=10 | Size=255 | Required=Falso

@@ -1,0 +1,12 @@
+TABLE: t_Pratica_Partecipanti
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+IdPratica | Type=4 | Size=4 | Required=Falso
+IdPartecipante | Type=4 | Size=4 | Required=Falso
+CreatedAt | Type=8 | Size=8 | Required=Falso
+CreatedFrom | Type=10 | Size=255 | Required=Falso
+ModifiedAt | Type=8 | Size=8 | Required=Falso
+ModifiedFrom | Type=10 | Size=255 | Required=Falso
+Deleted | Type=1 | Size=1 | Required=Falso
+DeletedAt | Type=8 | Size=8 | Required=Falso
+DeletedFrom | Type=10 | Size=255 | Required=Falso

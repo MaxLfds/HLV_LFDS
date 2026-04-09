@@ -1,0 +1,4 @@
+SELECT IIf(Nz(sel.IdPraticaServizio,0)>0,True,False) AS Selected, ps.ID AS IdPraticaServizio, p.ID AS IdPratica, p.NumeroPratica, p.NumeroDolphin, p.DataPartenza, Nz(ps.CommissioneVenditore,0) AS CommissioneVenditore
+FROM (((t_Pratica_Servizi AS ps INNER JOIN t_Pratiche AS p ON ps.IdPratica = p.ID) LEFT JOIN (SELECT IdPratica, Sum(PrezzoVendita) AS TotVendita FROM t_Pratica_Servizi WHERE Deleted = False GROUP BY IdPratica)  AS s ON p.ID = s.IdPratica) LEFT JOIN (SELECT IdPratica, Sum(Importo) AS TotIncassi FROM t_IncassiPratica WHERE Deleted = False GROUP BY IdPratica)  AS ic ON p.ID = ic.IdPratica) LEFT JOIN t_Provvigioni_Selezione AS sel ON ps.ID = sel.IdPraticaServizio
+WHERE 1=1 And p.Deleted=False And ps.Deleted=False And p.Preventivo=False And p.Completata=True And p.DataPartenza<Date() And Nz(ps.IdLiquidazioneDettaglio,0)=0 And Nz(ps.CommissioneVenditore,0)<>0 And (Nz(s.TotVendita,0)-Nz(ic.TotIncassi,0))=0;
+

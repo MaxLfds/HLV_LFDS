@@ -1,0 +1,19 @@
+TABLE: t_Intestatari
+--------------------------------------------------
+ID | Type=4 | Size=4 | Required=Falso
+Denominazione | Type=10 | Size=255 | Required=Falso
+Cognome | Type=10 | Size=255 | Required=Falso
+Nome | Type=10 | Size=255 | Required=Falso
+Via | Type=10 | Size=255 | Required=Falso
+Cap | Type=10 | Size=255 | Required=Falso
+Localita | Type=10 | Size=255 | Required=Falso
+Provincia | Type=10 | Size=255 | Required=Falso
+CodiceFiscale_PartitaIva | Type=10 | Size=255 | Required=Falso
+Privato | Type=1 | Size=1 | Required=Falso
+CreatedAt | Type=8 | Size=8 | Required=Falso
+CreatedFrom | Type=10 | Size=255 | Required=Falso
+ModifiedAt | Type=8 | Size=8 | Required=Falso
+ModifiedFrom | Type=10 | Size=255 | Required=Falso
+Deleted | Type=1 | Size=1 | Required=Falso
+DeletedAt | Type=8 | Size=8 | Required=Falso
+DeletedFrom | Type=10 | Size=255 | Required=Falso
